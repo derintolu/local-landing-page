@@ -1,8 +1,8 @@
 {
   "seo": {
-    "title": "Astro Blog + Tina",
-    "description": "Welcome to my website!",
-    "siteOwner": "Your name here"
+    "title": "Meadowview Luxury Real Estate | Century 21 Masters",
+    "description": "Lisa & Ella Butterwegge - Your trusted luxury real estate team in Meadowview, Temecula. Median home price $1.35M. Contact us for exclusive buyer opportunities.",
+    "siteOwner": "Lisa & Ella Butterwegge - Century 21 Masters"
   },
   "nav": [
     {
@@ -10,29 +10,29 @@
       "link": "/"
     },
     {
-      "title": "Blog",
+      "title": "Market Data",
       "link": "/blog"
     },
     {
-      "title": "About",
+      "title": "About Us",
       "link": "/about"
     }
   ],
   "contactLinks": [
     {
-      "title": "Twitter",
-      "link": "https://x.com/tinacms",
-      "icon": "TbBrandTwitter"
+      "title": "Email",
+      "link": "mailto:contact@meadowview-luxury.com",
+      "icon": "TbMail"
     },
     {
-      "title": "Docs",
-      "link": "https://tina.io/docs",
-      "icon": "TbBook2"
+      "title": "Phone",
+      "link": "tel:+1-555-0123",
+      "icon": "TbPhone"
     },
     {
-      "title": "GitHub",
-      "link": "https://github.com/tinacms/tinacms",
-      "icon": "TbBrandGithub"
+      "title": "Century 21",
+      "link": "https://www.century21.com",
+      "icon": "TbHome"
     }
   ]
 }
